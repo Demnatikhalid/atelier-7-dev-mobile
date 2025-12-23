@@ -1,0 +1,41 @@
+name: flutter_style
+description: "Application Flutter avec thème et navigation multi-pages"
+# La ligne suivante empêche la publication accidentelle sur pub.dev
+publish_to: 'none' # Supprimez cette ligne si vous souhaitez publier sur pub.dev
+
+# Version de l'application
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icônes iOS style
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Lints pour de bonnes pratiques de code
+  flutter_lints: ^5.0.0
+
+# Section spécifique à Flutter
+flutter:
+  # Inclut les Material Icons
+  uses-material-design: true
+
+  # Assets de l'application - version flexible
+  assets:
+    - assets/images/
+  
+  # Polices personnalisées (optionnel - décommentez si besoin)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
+  #       - asset: assets/fonts/Roboto-Bold.ttf
+  #         weight: 700
