@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_style/theme/app_colors.dart';
 import '../pages/profile_page.dart';
 import '../pages/settings_page.dart';
 import '../pages/about_page.dart';
@@ -14,7 +15,7 @@ class AppDrawer extends StatelessWidget {
         children: [
           UserAccountsDrawerHeader(
             decoration: const BoxDecoration(
-              color: Color(0xFF42A5F5),
+              color: AppColors.secondary
             ),
             currentAccountPicture: const CircleAvatar(
               backgroundImage: AssetImage(
